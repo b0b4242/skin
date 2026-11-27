@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "name": "CinemaHQ Vision pack",
+  "skins": [
+    {
+      "id": "cinemahq-vision",
+      "name": "CinemaHQ Vision",
+      "url": "https://example.com/cinemahq/skins/cinemahq-vision.json",
+      "version": 1
+    }
+  ]
+}
